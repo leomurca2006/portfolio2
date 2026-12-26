@@ -24,7 +24,7 @@ export const PROJETS: Projet[] = [
 
   { slug: "pokédex",
     titre: "Pokédex",
-    resume: "Ce projet à été fais en groupe de deux dans lequel on à intégré l'api de pokemon afin d'y reproduire de manière plus agréable le pokédex",
+    resume: "Ce projet a été fait en groupe de deux dans lequel on a intégré l'api de pokemon afin d'y reproduire de manière plus agréable le pokédex",
     annee: 2026,
     tags: ["Projet cours"],
     image: "/Pokedex.png" },
